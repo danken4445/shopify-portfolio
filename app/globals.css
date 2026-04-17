@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --background: #070810;
+  --foreground: #d1f7ff;
+  --accent-primary: #ff2a6d;
+  --accent-secondary: #d1f7ff;
+  --surface-glass: rgba(12, 16, 28, 0.56);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-secondary: var(--accent-secondary);
+  --color-surface-glass: var(--surface-glass);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(255, 42, 109, 0.16), transparent 34%),
+    radial-gradient(circle at 82% 18%, rgba(209, 247, 255, 0.14), transparent 30%),
+    linear-gradient(165deg, #04050d 0%, #0a0d1d 52%, #06070f 100%);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  border-color: rgba(209, 247, 255, 0.2);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+@keyframes x-slider {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(calc(-100% - 1.5rem));
+  }
+}
